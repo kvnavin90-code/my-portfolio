@@ -1,17 +1,16 @@
-
 import AboutAni from "@/components/aboutAnimi";
 import React from "react";
 import * as motion from "motion/react-client";
 
 const page = () => {
   return (
-    <main className="w-full min-h-dvh grid grid-cols-1 md:grid-cols-[35%_65%] lg:grid-cols-[30%_70%] pt-24 sm:pt-28 md:pt-32 pb-24 md:pb-12 px-[clamp(1rem,3vw,3rem)] overflow-x-hidden">
+    <main className="w-full min-h-dvh grid grid-cols-1 md:grid-cols-[35%_65%] lg:grid-cols-[30%_70%] pt-6 md:pt-40 pb-28 md:pb-14 px-[clamp(1rem,3vw,3rem)] overflow-x-hidden">
       {/* Visual / Title Section */}
       <motion.section
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ type: "spring", stiffness: 100, damping: 15 }}
-        className="flex flex-col items-center justify-start md:justify-center p-2 md:p-6 md:sticky md:top-28 md:h-[calc(100vh-8rem)]"
+        className="flex flex-col items-center justify-start md:justify-center p-2 md:p-6 md:sticky md:top-36 md:h-[calc(100vh-10rem)]"
       >
         <h1 className="text-[clamp(2.2rem,5vw,4.5rem)] font-bold text-center leading-tight tracking-tight mb-2">
           About Me

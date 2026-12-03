@@ -60,7 +60,7 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="w-full min-h-dvh flex flex-col justify-start items-center pt-[clamp(12rem,16vh,18rem)] pb-[clamp(6rem,14vh,8rem)] px-[clamp(1rem,4vw,3.5rem)] overflow-x-hidden">
+   <main className="w-full min-h-dvh flex flex-col justify-start items-center pt-6 md:pt-[clamp(12rem,16vh,18rem)] pb-28 md:pb-[clamp(6rem,14vh,8rem)] px-[clamp(1rem,4vw,3.5rem)] overflow-x-hidden">
       <div className="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-[45%_55%] gap-[clamp(2.5rem,5vw,5rem)] items-start">
         
         {/* Left Column: Recruiter Hook, Direct Info & Animation */}
